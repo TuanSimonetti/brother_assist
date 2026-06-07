@@ -1,5 +1,5 @@
 from vosk import Model, KaldiRecognizer
-from src.configs.config_path.config_path import bigger_model_path, small_model_path
+from src.configs.config_envs.config_envs import bigger_model_path, small_model_path
 from src.configs.config_system.config_check_system import config_check_system
 
 

@@ -3,6 +3,10 @@ vosk==0.3.45
 
 # system
 psutil==7.2.2
+python-dotenv==1.2.2
+
+# Macros
+pyautogui==0.9.54
 
 # Mic - Audio
 pyaudio==0.2.14
