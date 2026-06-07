@@ -7,5 +7,4 @@ def service_mic_audio_stream():
 
 
 def service_mic_audio_stream_terminate():
-    p = pyaudio.PyAudio()
-    return p.terminate()
+    pyaudio.PyAudio().terminate()
