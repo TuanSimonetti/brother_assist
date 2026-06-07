@@ -1,0 +1,8 @@
+# Artificial Inteligence
+vosk==0.3.45
+
+# system
+psutil==7.2.2
+
+# Mic - Audio
+pyaudio==0.2.14
