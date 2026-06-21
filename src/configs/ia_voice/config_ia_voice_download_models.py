@@ -13,9 +13,9 @@ def config_donwload_models_and_unzip(ia_model):
     path_to_save_bigger_model = Path(f"{bigger_model_path}.zip")
 
     # 2. Garantir que a arvore de diretorios exista enates do download
-    if Path(small_model_path).exists():
+    if path_to_save_small_model.exists():
         return print("Modelo small ja instalado")
-    elif Path(bigger_model_path).exists():
+    elif path_to_save_bigger_model.exists():
         return print("Modelo bigger ja instalado")
     else:
         path_models_to_save.mkdir(parents=True, exist_ok=True)
@@ -30,8 +30,8 @@ def config_donwload_models_and_unzip(ia_model):
         else:
             print("Download do modelo small concluido com sucesso")
             try:
-                with zipfile.ZipFile(path_models_to_save, "r") as zip_ref:
-                    zip_ref.extractall(path_models_to_save)
+                with zipfile.ZipFile(path_to_save_small_model, "r") as zip_ref:
+                    zip_ref.extractall(path_to_save_small_model.parent)
             except Exception as e:
                 print(f"Erro ao descompacar o modelo small: {e}")
             else:
@@ -50,8 +50,8 @@ def config_donwload_models_and_unzip(ia_model):
         else:
             print("Download do modelo bigger concluido com sucesso")
             try:
-                with zipfile.ZipFile(path_models_to_save, "r") as zip_ref:
-                    zip_ref.extractall(path_models_to_save)
+                with zipfile.ZipFile(path_to_save_bigger_model, "r") as zip_ref:
+                    zip_ref.extractall(path_to_save_bigger_model.parent)
             except Exception as e:
                 print(f"Erro ao descompactar o modelo bigger: {e}")
             else:

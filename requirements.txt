@@ -10,3 +10,9 @@ pyautogui==0.9.54
 
 # Mic - Audio
 pyaudio==0.2.14
+
+# IA
+google-genai==2.8.0
+
+# WebScrapping
+pytest-playwright==0.8.0
